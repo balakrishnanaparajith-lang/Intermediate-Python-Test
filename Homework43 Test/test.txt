@@ -1,0 +1,21 @@
+1. b
+2. a
+3. c
+4. a
+5. b
+6. b
+7. d
+8. c
+9. d
+10. b
+11. String slicing is when you extract a portion of a string using certain syntax. E.G: print("HelloWorld"[1:4])
+and this would output "ell".
+13. These are four functions: upper() makes all the characters in a string uppercase, strip()
+removes all spaces from a string , lower() converts all the characters to lowercase and replace()
+replaces a part of the string.
+14. Both of them tell you the index of a certain part of a string but find() returns -1 if not found
+but index() inputs an error message if the part is not found.
+18. The difference between dict.get() and dict[key] is if the key is not found dict.get() will not show an error but dic[key] will show the error message.
+20. The update() function updates a certain value in the dictionary or can also add a new value in the dictionary.
+The pop() function removes a key but returns its value.
+21. 
